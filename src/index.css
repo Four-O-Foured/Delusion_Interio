@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: kalam;
+    src : url(fonts/Kalam-Regular.ttf)
+}
+
+@font-face {
+    font-family: Momo;
+    src : url(fonts/MomoSignature-Regular.ttf)
+}
+@font-face {
+    font-family: nunito;
+    src : url(fonts/Nunito-VariableFont_wght.ttf)
+}
+
+body {
+    overflow-x: hidden;
+    background-color: #FAF3E1;
+}
+
+
