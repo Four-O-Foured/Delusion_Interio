@@ -3,13 +3,16 @@ import "./index.css";
 import App from "./App.jsx";
 import { BrowserRouter } from "react-router-dom";
 import NavBar from "./components/NavBar";
-import StarsAnimation from "./components/StarsAnimation"
+import StarsAnimation from "./components/StarsAnimation";
+import SmoothScroll from "./components/SmoothScroll";
 
 
 createRoot(document.getElementById("root")).render(
     <BrowserRouter>
-        <StarsAnimation navbar={<NavBar />}>
-            <App />
-        </StarsAnimation>
+        <SmoothScroll>
+            <StarsAnimation navbar={<NavBar />}>
+                <App />
+            </StarsAnimation>
+        </SmoothScroll>
     </BrowserRouter>
 );
